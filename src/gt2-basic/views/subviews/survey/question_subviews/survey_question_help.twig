@@ -27,7 +27,7 @@
 <!-- Survey question help -->
 <div class="{{ aSurveyInfo.class.helpcontainer }} col-12 {{ optionsClass }}" {{ aSurveyInfo.attr.helpcontainer }}>
     {% if optionsClass %}
-        <div class="{{ aSurveyInfo.class.lsquestionhelp }}" >
+        <div id="ls-question-help-{{ aQuestion.SGQ }}" class="{{ aSurveyInfo.class.lsquestionhelp }}">
             <span class="fa fa-question-circle" aria-hidden="true"></span>
             <br />
             <div class="help-content">
@@ -35,7 +35,7 @@
             </div>
         </div>
     {% elseif aQuestion.help.show %}
-        <div class="{{ aSurveyInfo.class.lsquestionhelp }}">
+        <div id="ls-question-help-{{ aQuestion.SGQ }}" class="{{ aSurveyInfo.class.lsquestionhelp }}">
             {{ aQuestion.help.text | raw }}
         </div>
     {% else %}
